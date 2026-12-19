@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Адреса пяти учебных шоурумов FORMA в Санкт-Петербурге.">
+  <title>Контакты — FORMA</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FORMA — главная"><img src="images/logo.svg" alt="FORMA"><span>FORMA</span></a>
+    <nav class="main-nav" aria-label="Главное меню">
+      <a href="index.html">Главная</a>
+      <a href="index.html#collection">Коллекция</a>
+      <a href="catalog.html">Товары</a>
+      <a class="active" href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+78121234567">+7 (812) 123-45-67</a>
+      <a class="cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a>
+      <button class="auth-open" type="button" data-auth-open>Войти</button>
+    </div>
+  </header>
+
+  <main class="contacts-page section-wrap">
+    <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Контакты</span></div>
+    <div class="contacts-heading">
+      <div><p class="eyebrow">Будем рады знакомству</p><h1>Приходите<br><em>в гости.</em></h1></div>
+    </div>
+
+    <div class="contacts-layout">
+      <section class="contact-card" aria-labelledby="showrooms-title">
+        <p class="eyebrow" id="showrooms-title">Наши шоурумы в Петербурге</p>
+        <div class="showroom-list">
+          <article class="showroom-item" id="store-elektrosila">
+            <h2>Электросила</h2>
+            <p><span>Адрес</span><br>Московский проспект, 141А</p>
+            <p><span>Телефон</span><br><a href="tel:+78120000001">+7 (812) 000-00-01</a></p>
+          </article>
+          <article class="showroom-item" id="store-galeria">
+            <h2>Галерея</h2>
+            <p><span>Адрес</span><br>Лиговский проспект, 30А</p>
+            <p><span>Телефон</span><br><a href="tel:+78120000002">+7 (812) 000-00-02</a></p>
+          </article>
+          <article class="showroom-item" id="store-okhta">
+            <h2>Охта Молл</h2>
+            <p><span>Адрес</span><br>Брантовская дорога, 3, строение 1</p>
+            <p><span>Телефон</span><br><a href="tel:+78120000003">+7 (812) 000-00-03</a></p>
+          </article>
+          <article class="showroom-item" id="store-piterland">
+            <h2>Питерлэнд</h2>
+            <p><span>Адрес</span><br>Приморский проспект, 72</p>
+            <p><span>Телефон</span><br><a href="tel:+78120000004">+7 (812) 000-00-04</a></p>
+          </article>
+          <article class="showroom-item" id="store-leto">
+            <h2>Лето</h2>
+            <p><span>Адрес</span><br>Пулковское шоссе, 25, корпус 1, литера А</p>
+            <p><span>Телефон</span><br><a href="tel:+78120000005">+7 (812) 000-00-05</a></p>
+          </article>
+        </div>
+        <p class="contact-email"><span>Почта</span><br><a href="mailto:hello@forma-mebel.ru">hello@forma-mebel.ru</a></p>
+      </section>
+
+      <div class="map-panel">
+        <div class="map-frame" id="store-map" role="application" aria-label="Интерактивная карта шоурумов FORMA в Санкт-Петербурге"></div>
+        <a class="map-external" data-open-map href="https://www.openstreetmap.org/#map=11/59.93/30.36" target="_blank" rel="noopener">Открыть карту</a>
+      </div>
+    </div>
+
+    <section class="contact-bottom">
+      <p>Есть вопрос или идея для дома?</p>
+      <a class="button" href="mailto:hello@forma-mebel.ru">Напишите нам</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt=""><span>FORMA</span></a>
+    <p>Мебель, которая задаёт настроение.</p>
+    <a href="contacts.html">Адреса и контакты</a>
+    <small>© FORMA, 2026</small>
+  </footer>
+
+  <script src="common.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+  <script src="contacts.js" defer></script>
+</body>
+</html>

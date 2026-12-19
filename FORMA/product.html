@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Информация о товаре FORMA и наличие в магазинах Санкт-Петербурга.">
+  <title>Товар — FORMA</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FORMA — главная"><img src="images/logo.svg" alt="FORMA"><span>FORMA</span></a>
+    <nav class="main-nav" aria-label="Главное меню">
+      <a href="index.html">Главная</a>
+      <a href="index.html#collection">Коллекция</a>
+      <a class="active" href="catalog.html">Товары</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+78121234567">+7 (812) 123-45-67</a>
+      <a class="cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a>
+      <button class="auth-open" type="button" data-auth-open>Войти</button>
+    </div>
+  </header>
+
+  <main class="detail-page section-wrap">
+    <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><a href="catalog.html">Товары</a><span>/</span><span data-product-name>Товар</span></div>
+    <div class="detail-layout">
+      <div class="detail-image-frame"><img data-product-image alt="" fetchpriority="high"></div>
+      <article class="detail-info">
+        <p class="eyebrow" data-product-category>Категория</p>
+        <h1><em data-product-name>Загружаем товар…</em></h1>
+        <p class="detail-sku" data-product-sku></p>
+        <p class="detail-lead" data-product-description></p>
+        <p class="price"><span data-product-price></span> <small>за единицу</small></p>
+        <button class="button" type="button" data-add-to-cart disabled>Добавить в корзину</button>
+        <p class="cart-message" data-cart-message aria-live="polite"></p>
+        <dl class="spec-list">
+          <div><dt>Размер</dt><dd data-product-dimensions></dd></div>
+          <div><dt>Материал</dt><dd data-product-material></dd></div>
+        </dl>
+        <section class="availability" aria-labelledby="availability-title">
+          <h2 id="availability-title">В каких магазинах есть товар</h2>
+          <ul data-product-stores></ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt=""><span>FORMA</span></a>
+    <p>Мебель, которая задаёт настроение.</p>
+    <a href="contacts.html">Адреса и контакты</a>
+    <small>© FORMA, 2026</small>
+  </footer>
+  <script src="common.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="product.js" defer></script>
+</body>
+</html>

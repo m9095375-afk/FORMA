@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FORMA — мебель для дома с продуманным дизайном и натуральными материалами.">
+  <title>FORMA — мебель, которая задаёт настроение</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FORMA — главная"><img src="images/logo.svg" alt="FORMA"><span>FORMA</span></a>
+    <nav class="main-nav" aria-label="Главное меню">
+      <a class="active" href="index.html">Главная</a><a href="#collection">Коллекция</a><a href="catalog.html">Товары</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions"><a class="header-phone" href="tel:+78121234567">+7 (812) 123-45-67</a><a class="cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a><button class="auth-open" type="button" data-auth-open>Войти</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Мебель для жизни</p>
+        <h1>Дом начинается<br>с <em>ощущения</em></h1>
+        <p class="hero-text">Создаём спокойные и функциональные интерьеры. Натуральные материалы, честные формы и внимание к каждой детали.</p>
+        <a class="button" href="#collection">Смотреть коллекцию</a>
+      </div>
+      <div class="hero-gallery" aria-label="Фотография дивана из коллекции FORMA">
+        <figure class="gallery-photo hero-photo">
+          <img src="images/hero-living-room.jpg" alt="Зелёный диван в светлой гостиной" onerror="this.hidden=true">
+          <figcaption>Фото: <a href="https://unsplash.com/photos/living-room-with-green-sofa-and-carousel-art-8FELip6osY0" target="_blank" rel="noopener">Planet Volumes / Unsplash</a></figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#about">Листайте вниз</a>
+    </section>
+    <section class="intro section-wrap" id="about">
+      <p class="eyebrow">Наш подход</p><h2>Меньше лишнего.<br><em>Больше вашего.</em></h2>
+      <p>Мы верим, что хорошая мебель не перетягивает внимание на себя. Она помогает дому стать именно вашим — уютным, удобным и настоящим.</p>
+    </section>
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading"><div><p class="eyebrow">Выбор FORMA</p><h2>Новинки</h2></div><a class="text-link" href="catalog.html">Каталог</a></div>
+      <div class="product-grid">
+        <a class="product-card" href="product.html?item=1"><div class="product-placeholder"><img src="images/products/01-kivik.jpg" alt="Диван KIVIK" loading="lazy"></div><div><h3>KIVIK</h3><p>Диван · 89 990 ₽</p></div></a>
+        <a class="product-card" href="product.html?item=5"><div class="product-placeholder"><img src="images/products/05-pong.jpg" alt="Кресло POÄNG" loading="lazy"></div><div><h3>POÄNG</h3><p>Кресло · 18 990 ₽</p></div></a>
+        <a class="product-card" href="product.html?item=13"><div class="product-placeholder"><img src="images/products/13-malm.jpg" alt="Кровать MALM" loading="lazy"></div><div><h3>MALM</h3><p>Кровать · 54 990 ₽</p></div></a>
+        <a class="product-card" href="product.html?item=9"><div class="product-placeholder"><img src="images/products/09-lisabo.jpg" alt="Стол LISABO" loading="lazy"></div><div><h3>LISABO</h3><p>Стол · 27 990 ₽</p></div></a>
+        <a class="product-card" href="product.html?item=17"><div class="product-placeholder"><img src="images/products/17-billy.jpg" alt="Стеллаж BILLY" loading="lazy"></div><div><h3>BILLY</h3><p>Стеллаж · 12 990 ₽</p></div></a>
+        <a class="product-card" href="product.html?item=22"><div class="product-placeholder"><img src="images/products/22-ranarp.jpg" alt="Настольная лампа RANARP" loading="lazy"></div><div><h3>RANARP</h3><p>Настольная лампа · 6 990 ₽</p></div></a>
+      </div>
+    </section>
+    <section class="quote-band"><p>«Хороший дизайн — это когда<br>дома становится <em>легче дышать.</em>»</p><span>Команда FORMA</span></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><img src="images/logo.svg" alt=""><span>FORMA</span></a><p>Мебель, которая задаёт настроение.</p><a href="contacts.html">Адреса и контакты</a><small>© FORMA, 2026</small></footer>
+  <script src="common.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="index.js" defer></script>
+</body>
+</html>

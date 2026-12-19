@@ -1,0 +1,464 @@
+[
+  {
+    "id": 1,
+    "sku": "FM-001",
+    "name": "KIVIK",
+    "category": "sofas",
+    "categoryName": "Диваны",
+    "price": 89990,
+    "image": "images/products/01-kivik.jpg",
+    "source": "https://www.ikea.com/",
+    "description": "Просторный диван с широкими подлокотниками и глубоким сиденьем для отдыха всей семьи.",
+    "dimensions": "228 × 95 × 83 см",
+    "material": "Тканевая обивка, каркас из дерева и ДСП",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta"
+    ],
+    "popularity": 87
+  },
+  {
+    "id": 2,
+    "sku": "FM-002",
+    "name": "VIMLE",
+    "category": "sofas",
+    "categoryName": "Диваны",
+    "price": 124990,
+    "image": "images/products/02-vimle.jpg",
+    "source": "https://www.ikea.com/it/it/",
+    "description": "Модульный диван с лаконичным силуэтом и удобной спинкой для ежедневного использования.",
+    "dimensions": "241 × 98 × 83 см",
+    "material": "Тканевая обивка, деревянный каркас",
+    "stores": [
+      "galeria",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 44
+  },
+  {
+    "id": 3,
+    "sku": "FM-003",
+    "name": "EKTORP",
+    "category": "sofas",
+    "categoryName": "Диваны",
+    "price": 79990,
+    "image": "images/products/03-ektorp.jpg",
+    "source": "https://www.ikea.com/",
+    "description": "Мягкий диван с округлыми формами и съёмным чехлом, который помогает обновить интерьер.",
+    "dimensions": "218 × 88 × 88 см",
+    "material": "Тканевый чехол, каркас из массива и ДСП",
+    "stores": [
+      "elektrosila",
+      "okhta",
+      "leto"
+    ],
+    "popularity": 93
+  },
+  {
+    "id": 4,
+    "sku": "FM-004",
+    "name": "FRIHETEN",
+    "category": "sofas",
+    "categoryName": "Диваны",
+    "price": 109990,
+    "image": "images/products/04-friheten.jpg",
+    "source": "https://www.ikea.com/nl/en/",
+    "description": "Диван-кровать с местом для хранения постельных принадлежностей.",
+    "dimensions": "230 × 151 × 66 см",
+    "material": "Тканевая обивка, металлический механизм",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "piterland"
+    ],
+    "popularity": 67
+  },
+  {
+    "id": 5,
+    "sku": "FM-005",
+    "name": "POÄNG",
+    "category": "armchairs",
+    "categoryName": "Кресла",
+    "price": 18990,
+    "image": "images/products/05-pong.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Лёгкое кресло с упругой гнутой рамой, которая слегка пружинит при посадке.",
+    "dimensions": "68 × 82 × 100 см",
+    "material": "Гнутый шпон, тканевая подушка",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta",
+      "leto"
+    ],
+    "popularity": 99
+  },
+  {
+    "id": 6,
+    "sku": "FM-006",
+    "name": "STRANDMON",
+    "category": "armchairs",
+    "categoryName": "Кресла",
+    "price": 34990,
+    "image": "images/products/06-strandmon.jpg",
+    "source": "https://www.ikea.com/be/en/",
+    "description": "Кресло с высокой спинкой и боковинами, создающими уютное место для чтения.",
+    "dimensions": "82 × 96 × 101 см",
+    "material": "Тканевая обивка, деревянный каркас",
+    "stores": [
+      "galeria",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 78
+  },
+  {
+    "id": 7,
+    "sku": "FM-007",
+    "name": "EKENÄSET",
+    "category": "armchairs",
+    "categoryName": "Кресла",
+    "price": 29990,
+    "image": "images/products/07-ekenset.jpg",
+    "source": "https://www.ikea.com/",
+    "description": "Компактное кресло на деревянных ножках с выразительной скандинавской формой.",
+    "dimensions": "64 × 78 × 76 см",
+    "material": "Ткань, массив дерева",
+    "stores": [
+      "elektrosila",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 52
+  },
+  {
+    "id": 8,
+    "sku": "FM-008",
+    "name": "DYVLINGE",
+    "category": "armchairs",
+    "categoryName": "Кресла",
+    "price": 23990,
+    "image": "images/products/08-dyvlinge.jpg",
+    "source": "https://www.ikea.com/hk/en/",
+    "description": "Низкое вращающееся кресло с мягкой округлой посадкой.",
+    "dimensions": "63 × 68 × 70 см",
+    "material": "Ткань, стальная основа",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "leto"
+    ],
+    "popularity": 88
+  },
+  {
+    "id": 9,
+    "sku": "FM-009",
+    "name": "LISABO",
+    "category": "tables",
+    "categoryName": "Столы",
+    "price": 27990,
+    "image": "images/products/09-lisabo.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Обеденный стол с натуральной фактурой дерева и лёгким визуальным силуэтом.",
+    "dimensions": "140 × 78 × 74 см",
+    "material": "Шпон ясеня, ножки из массива берёзы",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta"
+    ],
+    "popularity": 72
+  },
+  {
+    "id": 10,
+    "sku": "FM-010",
+    "name": "NORDEN",
+    "category": "tables",
+    "categoryName": "Столы",
+    "price": 32990,
+    "image": "images/products/10-norden.jpg",
+    "source": "https://www.ikea.com/ch/en/",
+    "description": "Раскладной стол с дополнительными вставками для семейных обедов и встреч.",
+    "dimensions": "26/89/152 × 80 × 74 см",
+    "material": "Массив берёзы",
+    "stores": [
+      "galeria",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 61
+  },
+  {
+    "id": 11,
+    "sku": "FM-011",
+    "name": "LACK",
+    "category": "tables",
+    "categoryName": "Столы",
+    "price": 4990,
+    "image": "images/products/11-lack.jpg",
+    "source": "https://www.ikea.com/us/en/",
+    "description": "Небольшой приставной столик для лампы, книг или чашки рядом с диваном.",
+    "dimensions": "55 × 55 × 45 см",
+    "material": "ДСП и древесноволокнистая плита",
+    "stores": [
+      "elektrosila",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 91
+  },
+  {
+    "id": 12,
+    "sku": "FM-012",
+    "name": "INGATORP",
+    "category": "tables",
+    "categoryName": "Столы",
+    "price": 44990,
+    "image": "images/products/12-ingatorp.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Круглый стол с центральной вставкой, которая увеличивает место для гостей.",
+    "dimensions": "110/155 × 110 × 74 см",
+    "material": "Окрашенное дерево и ДСП",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 39
+  },
+  {
+    "id": 13,
+    "sku": "FM-013",
+    "name": "MALM",
+    "category": "beds",
+    "categoryName": "Кровати",
+    "price": 54990,
+    "image": "images/products/13-malm.jpg",
+    "source": "https://www.ikea.com/fr/fr/",
+    "description": "Кровать с высокой спинкой и чистыми прямыми линиями; основание под матрас приобретается отдельно.",
+    "dimensions": "Ширина 140 см, длина 200 см",
+    "material": "ДСП, ДВП, шпонированная отделка",
+    "stores": [
+      "elektrosila",
+      "okhta",
+      "leto"
+    ],
+    "popularity": 96
+  },
+  {
+    "id": 14,
+    "sku": "FM-014",
+    "name": "BRIMNES",
+    "category": "beds",
+    "categoryName": "Кровати",
+    "price": 62990,
+    "image": "images/products/14-brimnes-room.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Кровать с выдвижными ящиками, чтобы использовать пространство под спальным местом.",
+    "dimensions": "Ширина 160 см, длина 200 см",
+    "material": "ДСП, ДВП, бумажная плёнка",
+    "stores": [
+      "galeria",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 55
+  },
+  {
+    "id": 15,
+    "sku": "FM-015",
+    "name": "HEMNES",
+    "category": "beds",
+    "categoryName": "Кровати",
+    "price": 69990,
+    "image": "images/products/15-hemnes.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Классическая кровать с окрашенной поверхностью и прочными деревянными элементами.",
+    "dimensions": "Ширина 160 см, длина 200 см",
+    "material": "Массив сосны, морилка и акриловая краска",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 81
+  },
+  {
+    "id": 16,
+    "sku": "FM-016",
+    "name": "SLATTUM",
+    "category": "beds",
+    "categoryName": "Кровати",
+    "price": 39990,
+    "image": "images/products/16-slattum.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Кровать с мягким изголовьем и обивкой нейтрального оттенка.",
+    "dimensions": "Ширина 140 см, длина 200 см",
+    "material": "Полиэстер, сталь и ДСП",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta"
+    ],
+    "popularity": 43
+  },
+  {
+    "id": 17,
+    "sku": "FM-017",
+    "name": "BILLY",
+    "category": "storage",
+    "categoryName": "Хранение",
+    "price": 12990,
+    "image": "images/products/17-billy.jpg",
+    "source": "https://www.ikea.com/nl/en/",
+    "description": "Узкий стеллаж для книг и предметов декора, который можно дополнить дверцами.",
+    "dimensions": "80 × 28 × 202 см",
+    "material": "ДСП, бумажная плёнка",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta",
+      "leto"
+    ],
+    "popularity": 100
+  },
+  {
+    "id": 18,
+    "sku": "FM-018",
+    "name": "KALLAX",
+    "category": "storage",
+    "categoryName": "Хранение",
+    "price": 8990,
+    "image": "images/products/18-kallax.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Стеллаж с квадратными секциями для коробок, книг и любимых вещей.",
+    "dimensions": "77 × 39 × 147 см",
+    "material": "ДСП и древесноволокнистая плита",
+    "stores": [
+      "galeria",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 74
+  },
+  {
+    "id": 19,
+    "sku": "FM-019",
+    "name": "HAUGA",
+    "category": "storage",
+    "categoryName": "Хранение",
+    "price": 27990,
+    "image": "images/products/19-hauga.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Шкаф с раздвижными дверями, полками и местом для одежды на плечиках.",
+    "dimensions": "118 × 55 × 199 см",
+    "material": "ДСП, ДВП, бумажная плёнка",
+    "stores": [
+      "elektrosila",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 59
+  },
+  {
+    "id": 20,
+    "sku": "FM-020",
+    "name": "MALM комод",
+    "category": "storage",
+    "categoryName": "Хранение",
+    "price": 21990,
+    "image": "images/products/20-malm-chest.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Комод с тремя выдвижными ящиками для одежды и домашних мелочей.",
+    "dimensions": "80 × 48 × 78 см",
+    "material": "ДСП, ДВП и акриловая краска",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 86
+  },
+  {
+    "id": 21,
+    "sku": "FM-021",
+    "name": "HEKTAR",
+    "category": "lighting",
+    "categoryName": "Освещение",
+    "price": 8990,
+    "image": "images/products/21-hektar.jpg",
+    "source": "https://www.ikea.com/nl/en/",
+    "description": "Настольная лампа с направленным светом и регулируемой конструкцией.",
+    "dimensions": "Основание 18 см, высота регулируется",
+    "material": "Сталь и алюминий с порошковым покрытием",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta"
+    ],
+    "popularity": 65
+  },
+  {
+    "id": 22,
+    "sku": "FM-022",
+    "name": "RANARP",
+    "category": "lighting",
+    "categoryName": "Освещение",
+    "price": 6990,
+    "image": "images/products/22-ranarp.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Рабочая лампа на устойчивом основании для стола или прикроватной тумбы.",
+    "dimensions": "Высота около 42 см",
+    "material": "Сталь, алюминий, текстильный шнур",
+    "stores": [
+      "galeria",
+      "okhta",
+      "piterland"
+    ],
+    "popularity": 30
+  },
+  {
+    "id": 23,
+    "sku": "FM-023",
+    "name": "FADO",
+    "category": "lighting",
+    "categoryName": "Освещение",
+    "price": 3990,
+    "image": "images/products/23-fado.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Настольный светильник с округлым матовым плафоном и мягким рассеянным светом.",
+    "dimensions": "Диаметр 25 см",
+    "material": "Стекло и полипропилен",
+    "stores": [
+      "elektrosila",
+      "piterland",
+      "leto"
+    ],
+    "popularity": 83
+  },
+  {
+    "id": 24,
+    "sku": "FM-024",
+    "name": "NYMÅNE",
+    "category": "lighting",
+    "categoryName": "Освещение",
+    "price": 5990,
+    "image": "images/products/24-nymane.jpg",
+    "source": "https://www.ikea.com/gb/en/",
+    "description": "Напольный светильник для чтения с направленным светом рядом с креслом или диваном.",
+    "dimensions": "Высота около 170 см",
+    "material": "Сталь и алюминий",
+    "stores": [
+      "elektrosila",
+      "galeria",
+      "okhta",
+      "leto"
+    ],
+    "popularity": 48
+  }
+]

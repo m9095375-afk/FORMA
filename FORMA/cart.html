@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Корзина товаров FORMA.">
+  <title>Корзина — FORMA</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FORMA — главная"><img src="images/logo.svg" alt="FORMA"><span>FORMA</span></a>
+    <nav class="main-nav" aria-label="Главное меню">
+      <a href="index.html">Главная</a>
+      <a href="index.html#collection">Коллекция</a>
+      <a href="catalog.html">Товары</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+78121234567">+7 (812) 123-45-67</a>
+      <a class="cart-link is-current" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a>
+      <button class="auth-open" type="button" data-auth-open>Войти</button>
+    </div>
+  </header>
+
+  <main class="cart-page section-wrap">
+    <div class="breadcrumbs"><a href="index.html">Главная</a><span>/</span><span>Корзина</span></div>
+    <div class="catalog-heading">
+      <div><p class="eyebrow">Ваш выбор FORMA</p><h1>Корзина <em>товаров.</em></h1></div>
+      <a class="text-link" href="catalog.html">Продолжить покупки</a>
+    </div>
+
+    <div class="cart-layout">
+      <section class="cart-items" id="cart-items" aria-label="Товары в корзине" aria-live="polite"></section>
+      <aside class="cart-summary">
+        <p class="eyebrow">Итого</p>
+        <div class="cart-total-row"><span>Товаров</span><span data-cart-quantity>0</span></div>
+        <div class="cart-total-row cart-total"><span>Сумма заказа</span><span data-cart-total>0 ₽</span></div>
+        <form class="checkout-form" data-checkout-form hidden>
+          <label>Ваше имя<input name="name" autocomplete="name" minlength="2" maxlength="80" pattern=".*\S.*" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" pattern="[^\s@]+@[^\s@]+\.[^\s@]+" required></label>
+          <label>Телефон<input name="phone" type="tel" autocomplete="tel" minlength="7" maxlength="20" pattern="[+0-9()\-\s]{7,20}" placeholder="+7 (___) ___-__-__" required></label>
+          <label class="consent"><input name="consent" type="checkbox" required><span>Согласен на обработку данных для заказа</span></label>
+          <button class="button" type="submit">Заказать</button>
+        </form>
+        <p class="form-message" data-order-result aria-live="polite"></p>
+        <p class="cart-empty-note" data-cart-empty-note>Добавьте товары из каталога — здесь появятся позиции и сумма заказа.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt=""><span>FORMA</span></a>
+    <p>Мебель, которая задаёт настроение.</p>
+    <a href="contacts.html">Адреса и контакты</a>
+    <small>© FORMA, 2026</small>
+  </footer>
+  <script src="cart.js" defer></script>
+  <script src="common.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="cart-page.js" defer></script>
+</body>
+</html>
